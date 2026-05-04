@@ -1,0 +1,20 @@
+{
+  "ytranscript:transcript-from-text": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "Y"
+    }
+  ],
+  "ytranscript:transcript-from-prompt": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "Y"
+    }
+  ],
+  "workspace:close-window": []
+}
